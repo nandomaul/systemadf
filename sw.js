@@ -1,13 +1,13 @@
 /* SystemADF 2.17.21 · generated during npm run build. */
 const RELEASE = "2.17.21";
-const BUILD_ID = "2.17.21-mwxekcfs";
+const BUILD_ID = "2.17.21-mx7cm34u";
 const APP_CACHE_PREFIX = "systemadf-app-";
 const APP_CACHE = APP_CACHE_PREFIX + BUILD_ID;
 const IMAGE_CACHE = "systemadf-images-v4";
 const FONT_CACHE = "systemadf-fonts-v3";
 const OFFLINE_URL = "/offline.html";
 const APP_SHELL = "/index.html";
-const PRECACHE = ["/","/404.html","/app-icons/apple-touch-icon.png","/app-icons/icon-192.png","/app-icons/icon-512.png","/assets/html2canvas.esm-BTH0Ap93.js","/assets/index-Bb-bEtpb.js","/assets/index-BgbW7UHp.js","/assets/index-C8au3Joz.js","/assets/index-ChURgxjP.js","/assets/index-Cwe4gsJk.js","/assets/index-D5AhFQay.js","/assets/index-Zk4YYj0p.css","/assets/index.es-BpjWSDa1.js","/assets/jspdf.es.min-CqOZgmET.js","/assets/jsQR-Bjp91nq4.js","/assets/notificationRuntime-NOB7fOgX.js","/assets/purify.es-Dlc2MFTI.js","/assets/vision_bundle-DBtvWB-X.js","/assets/web-7gGhMEdV.js","/assets/web-B0vH2VRU.js","/assets/web-BIFE4cuw.js","/assets/web-DtXmPQaF.js","/index.html","/manifest.webmanifest","/offline.html","/version.json"];
+const PRECACHE = ["/","/404.html","/app-icons/apple-touch-icon.png","/app-icons/icon-192.png","/app-icons/icon-512.png","/assets/heic-to-1.6.7-CHbOLBNR.js","/assets/html2canvas.esm-BTH0Ap93.js","/assets/index-B7ffAn_S.js","/assets/index-C3nctHli.js","/assets/index-C8au3Joz.js","/assets/index-CahNoKxy.js","/assets/index-CWmuwQTA.css","/assets/index-D5p0vpVK.js","/assets/index-QnD0Ky0h.js","/assets/index.es-DgOMSco_.js","/assets/jspdf.es.min-DlcggLvD.js","/assets/jsQR-BLJX3aNP.js","/assets/notificationRuntime-N7ue_Del.js","/assets/purify.es-Dlc2MFTI.js","/assets/vision_bundle-DBtvWB-X.js","/assets/web-Bu1ApK6B.js","/assets/web-C7xWM1Lk.js","/assets/web-CLr3KkUE.js","/assets/web-fLiBnL9j.js","/index.html","/manifest.webmanifest","/offline.html","/version.json"];
 const PRECACHE_PATHS = new Set(PRECACHE.map((entry) => new URL(entry, self.location.origin).pathname));
 const MAX_IMAGE_ENTRIES = 180;
 const MAX_FONT_ENTRIES = 32;
