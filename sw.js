@@ -1,13 +1,13 @@
 /* SystemADF 2.17.21 · generated during npm run build. */
 const RELEASE = "2.17.21";
-const BUILD_ID = "2.17.21-mxe5xuhm";
+const BUILD_ID = "2.17.21-mxeh60vv";
 const APP_CACHE_PREFIX = "systemadf-app-";
 const APP_CACHE = APP_CACHE_PREFIX + BUILD_ID;
 const IMAGE_CACHE = "systemadf-images-v4";
 const FONT_CACHE = "systemadf-fonts-v3";
 const OFFLINE_URL = "/offline.html";
 const APP_SHELL = "/index.html";
-const PRECACHE = ["/","/404.html","/app-icons/apple-touch-icon.png","/app-icons/icon-192.png","/app-icons/icon-512.png","/assets/heic-to-1.6.7-CHbOLBNR.js","/assets/html2canvas.esm-BTH0Ap93.js","/assets/index-B--8eVXI.css","/assets/index-BZOv3mR5.js","/assets/index-C8au3Joz.js","/assets/index-Cq0tBV8U.js","/assets/index-DqDkYXOr.js","/assets/index-JraoNUoP.js","/assets/index-n2IlzMrv.js","/assets/index.es-DPdPpRru.js","/assets/jspdf.es.min-C5ve0Y34.js","/assets/jsQR-Ctc0lH4N.js","/assets/notificationRuntime-C22P2WCW.js","/assets/purify.es-Dlc2MFTI.js","/assets/vision_bundle-DBtvWB-X.js","/assets/web-B_IfTKRZ.js","/assets/web-B66XwZ0G.js","/assets/web-BGUZyyhe.js","/assets/web-CcBLWOG3.js","/index.html","/manifest.webmanifest","/offline.html","/version.json"];
+const PRECACHE = ["/","/404.html","/app-icons/apple-touch-icon.png","/app-icons/icon-192.png","/app-icons/icon-512.png","/assets/heic-to-1.6.7-CHbOLBNR.js","/assets/html2canvas.esm-BTH0Ap93.js","/assets/index-B--8eVXI.css","/assets/index-Ba7ldzHh.js","/assets/index-BiOV9AuP.js","/assets/index-BQ9Rc9tV.js","/assets/index-BWsGEqHF.js","/assets/index-C8au3Joz.js","/assets/index-DqhOV7id.js","/assets/index.es-CSdthlZ0.js","/assets/jspdf.es.min-CZ3bhOYD.js","/assets/jsQR-Co_EVyR_.js","/assets/notificationRuntime-CxF8WUEu.js","/assets/purify.es-Dlc2MFTI.js","/assets/vision_bundle-DBtvWB-X.js","/assets/web-BLDZ8OVp.js","/assets/web-BXOQWuyC.js","/assets/web-d-gRFClA.js","/assets/web-L4hCpLg7.js","/index.html","/manifest.webmanifest","/offline.html","/version.json"];
 const PRECACHE_PATHS = new Set(PRECACHE.map((entry) => new URL(entry, self.location.origin).pathname));
 const MAX_IMAGE_ENTRIES = 180;
 const MAX_FONT_ENTRIES = 32;
