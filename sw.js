@@ -1,6 +1,6 @@
 /* SystemADF 2.17.21 · generated during npm run build. */
 const RELEASE = "2.17.21";
-const BUILD_ID = "2.17.21-mxsk0ovv";
+const BUILD_ID = "2.17.21-mxskh86v";
 const APP_CACHE_PREFIX = "systemadf-app-";
 const APP_CACHE = APP_CACHE_PREFIX + BUILD_ID;
 const IMAGE_CACHE = "systemadf-images-v4";
@@ -89,15 +89,17 @@ async function appAsset(request) {
   return cached || fetch(request);
 }
 
-async function navigation(request) {
-  const cache = await caches.open(APP_CACHE);
-  const shell = await cache.match(APP_SHELL);
-  if (shell) return shell;
+async function navigation() {
+  let response;
   try {
-    return await fetchRuntime(request);
+    const shellUrl = new URL(APP_SHELL, self.location.origin);
+    response = await fetch(shellUrl, { cache: "no-cache", credentials: "same-origin" });
+    if (response.ok) return response;
   } catch {
-    return (await cache.match(OFFLINE_URL)) || Response.error();
+    // Use the last cached release when the network is unavailable.
   }
+  const cache = await caches.open(APP_CACHE);
+  return (await cache.match(APP_SHELL)) || (await cache.match(OFFLINE_URL)) || response || Response.error();
 }
 
 async function broadcast(message) {
@@ -125,7 +127,11 @@ async function warmImages(urls) {
 }
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(APP_CACHE).then((cache) => cache.addAll(PRECACHE)));
+  event.waitUntil((async () => {
+    const cache = await caches.open(APP_CACHE);
+    await cache.addAll(PRECACHE);
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener("activate", (event) => {
@@ -162,10 +168,11 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(request.url);
   if (url.protocol !== "http:" && url.protocol !== "https:") return;
-  if (url.origin === self.location.origin && url.pathname.startsWith("/downloads/")) return;
+  if (url.origin === self.location.origin &&
+      (url.pathname.startsWith("/downloads/") || url.pathname === "/version.json")) return;
 
   if (request.mode === "navigate" && url.origin === self.location.origin) {
-    event.respondWith(navigation(request));
+    event.respondWith(navigation());
     return;
   }
 
